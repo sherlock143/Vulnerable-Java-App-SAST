@@ -1,0 +1,11 @@
+trigger:
+- master
+
+pool:
+  vmImage: 'ubuntu-latest'
+  steps:
+  -script: 
+   echo "This is demo YAML file for DevSecops pipeline"
+
+    displayName:
+    "print console Text for Demo only"
